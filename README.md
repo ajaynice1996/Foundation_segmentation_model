@@ -1,1 +1,1 @@
-# Foundation segmentation model for BraTS evaluation
+# Foundation segmentation model for Brain tumor segmentaion
