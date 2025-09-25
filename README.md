@@ -1,1 +1,1 @@
-# Foundation_segmentation_model
+# Foundation segmentation model for BraTS evaluation
